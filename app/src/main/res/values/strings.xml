@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">CHRISTMAS EVE</string>
+    <string name="app_name">Christmas Eve Countdown</string>
+    <string name="header_title">CHRISTMAS EVE</string>
+    <string name="header_subtitle">The magic is almost here.</string>
+    <string name="star_content_description">Glowing Christmas Star</string>
+    <string name="label_days">DAYS</string>
+    <string name="label_hours">HRS</string>
+    <string name="label_minutes">MIN</string>
+    <string name="label_seconds">SEC</string>
+    <string name="celebration_title">Merry Christmas Eve!</string>
+    <string name="footer_phrase">Let the Christmas magic begin.</string>
 </resources>
