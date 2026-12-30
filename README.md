@@ -1,9 +1,14 @@
 # Christmas Eve Countdown
 
 Атмосферное Android-приложение на **Kotlin + Jetpack Compose** с обратным отсчётом до сочельника (24 декабря, 00:00 по локальному времени устройства). Когда наступает 24 декабря, таймер автоматически сменяется поздравительной карточкой **«Merry Christmas Eve!»**.
-
+![Christmas Eve Banner](docs/screenshots/banner.png)
 ---
+## Скриншоты
 
+
+| :---: |
+| <img src="/docs/screenshots/christmasEve.jpg" alt="Illustrated mode screenshot" width="240" /> |
+---
 ## Возможности
 
 - **Живой обратный отсчёт** в формате `DAYS / HRS / MIN / SEC` с табличными цифрами и плавной анимацией смены значений.
