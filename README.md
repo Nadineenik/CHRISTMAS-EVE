@@ -5,8 +5,6 @@
 ---
 ## Скриншоты
 
-
-| :---: |
 | <img src="/docs/screenshots/christmasEve.jpg" alt="Illustrated mode screenshot" width="240" /> |
 ---
 ## Возможности
